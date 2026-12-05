@@ -1,0 +1,7 @@
+[
+  { "id": "kays", "name": "كايز برغر", "cuisine": "برغر • وجبات سريعة", "image": "/kays-5.jpg", "hours": "10:00 – 01:00", "open": true, "off": "الجمعة", "rating": "5.0", "delivery": 4, "eta": "20–30 دقيقة" },
+  { "id": "leila", "name": "مطبخ ليلى", "cuisine": "مطبخ تونسي • تقليدي", "image": "/menu/bg-2.jpg", "hours": "11:00 – 23:00", "open": true, "off": "الأحد", "rating": "4.9", "delivery": 3.5, "eta": "25–35 دقيقة" },
+  { "id": "bab", "name": "باب المدينة", "cuisine": "مشاوي • تونسي", "image": "/menu/bg-4.jpg", "hours": "12:00 – 00:00", "open": false, "off": "الاثنين", "rating": "4.8", "delivery": 4, "eta": "30–40 دقيقة" },
+  { "id": "pizza", "name": "بيتزا جم", "cuisine": "بيتزا • إيطالي", "image": "/menu/bg-5.jpg", "hours": "12:00 – 01:00", "open": true, "off": "الثلاثاء", "rating": "4.7", "delivery": 3, "eta": "20–30 دقيقة" },
+  { "id": "fresh", "name": "فريش بايت", "cuisine": "سلطات • صحي", "image": "/menu/bg-6.jpg", "hours": "09:00 – 22:00", "open": true, "off": "الأربعاء", "rating": "4.6", "delivery": 2.5, "eta": "15–25 دقيقة" }
+]
